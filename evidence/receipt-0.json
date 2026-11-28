@@ -1,0 +1,199 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "contract": "0xDDe7Fb5fa4fB31ee6d08FBCA3C2C6e0fA7Fc5648",
+  "sourceSha256": "618083630c6f0a62c06ddeab9b2047c370b1389c943e6c8ed73687be1556fa06",
+  "case": {
+    "challenges": 1,
+    "claim": "Misinterpretations of statistical tests remain widespread in scientific literature.",
+    "claim_hash": "220a448ee62d95cc71eba0ee98f000e138060678230b552f830b6bf3565a1574",
+    "doi": "10.1007/s10654-016-0149-3",
+    "events": 5,
+    "head": "5ea7cb5b79c960b6badee7c7abd82add9e61cdd6a000052066d38b29306ce1a1",
+    "id": "0",
+    "latest": {
+      "adjudication": true,
+      "authority_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27209009%20AND%20SRC:MED&format=json&resultType=core",
+      "claim_hash": "220a448ee62d95cc71eba0ee98f000e138060678230b552f830b6bf3565a1574",
+      "decision_hash": "6fa3b8cdabfea196c5f2ef1a1c9e345604f4fa2619e3509b84febcf1e725b0ff",
+      "notices": [
+        {
+          "id": "27272951",
+          "reference": "Eur J Epidemiol. 2016 May;31(5):443-4. doi: 10.1007/s10654-016-0158-2.",
+          "source": "MED",
+          "type": "Comment in"
+        },
+        {
+          "id": "28790078",
+          "reference": "Am J Health Syst Pharm. 2017 Aug 15;74(16):1262-1266. doi: 10.2146/ajhp160443.",
+          "source": "MED",
+          "type": "Comment in"
+        }
+      ],
+      "outcome": "SUPPORTED",
+      "reason": "ABSTRACT_SCOPE_ONLY",
+      "review": 1,
+      "scope": "ABSTRACT",
+      "semantic": {
+        "quote": "Misinterpretation and abuse of statistical tests, confidence intervals, and statistical power have been decried for decades, yet remain rampant. A key problem is that there are no interpretations of these concepts that are at once simple, intuitive, correct, and foolproof. Instead, correct use and interpretation of these statistics requires an attention to detail which seems to tax the patience of working scientists. This high cognitive demand has led to an epidemic of shortcut definitions and interpretations that are simply wrong, sometimes disastrously so-and yet these misinterpretations dominate much of the scientific literature.",
+        "reason": "The abstract explicitly links misinterpretation and abuse of statistical tests to ongoing widespread problems, stating that such misinterpretations dominate much of the scientific literature. This directly supports the claim that misinterpretations of statistical tests remain widespread in scientific literature, based solely on the supplied abstract.",
+        "stance": "SUPPORT"
+      },
+      "source": {
+        "bytes": 2090,
+        "sha256": "d1ddcadcab891047e2f1f23c3d1d1279021617ee577de97235da5efef2e19d8b"
+      },
+      "version": "citationtrace/1"
+    },
+    "manuscript": "Our methods discussion cites Greenland et al. (2016). Misinterpretations of statistical tests remain widespread in scientific literature.",
+    "owner": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+    "pmid": "27209009",
+    "reviewer": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+    "reviews": 2,
+    "scope": "ABSTRACT",
+    "source": {
+      "bytes": 2090,
+      "sha256": "d1ddcadcab891047e2f1f23c3d1d1279021617ee577de97235da5efef2e19d8b"
+    },
+    "state": "REVIEWED"
+  },
+  "events": [
+    {
+      "actor": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+      "case_id": "0",
+      "hash": "0293b9e9123044ea8999d69cf5e1ec41674fbcf545e5ae86503a9579bfd9b703",
+      "kind": "CREATED",
+      "payload": {
+        "claim": "Misinterpretations of statistical tests remain widespread in scientific literature.",
+        "claim_hash": "220a448ee62d95cc71eba0ee98f000e138060678230b552f830b6bf3565a1574",
+        "doi": "10.1007/s10654-016-0149-3",
+        "manuscript": "Our methods discussion cites Greenland et al. (2016). Misinterpretations of statistical tests remain widespread in scientific literature.",
+        "owner": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+        "pmid": "27209009",
+        "reviewer": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+        "scope": "ABSTRACT"
+      },
+      "previous": "",
+      "sequence": 0,
+      "version": "citationtrace/1"
+    },
+    {
+      "actor": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+      "case_id": "0",
+      "hash": "062ad0bcb633b77522609c89cda669276890385357d616988d415ef3ad2975fc",
+      "kind": "LOCKED",
+      "payload": {
+        "claim_hash": "220a448ee62d95cc71eba0ee98f000e138060678230b552f830b6bf3565a1574",
+        "source": {
+          "bytes": 2090,
+          "sha256": "d1ddcadcab891047e2f1f23c3d1d1279021617ee577de97235da5efef2e19d8b"
+        }
+      },
+      "previous": "0293b9e9123044ea8999d69cf5e1ec41674fbcf545e5ae86503a9579bfd9b703",
+      "sequence": 1,
+      "version": "citationtrace/1"
+    },
+    {
+      "actor": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+      "case_id": "0",
+      "hash": "9ffab3b3ebaf0f574ccc8369a10fac78c07ec1b24ad6f4accc53971c9c7235db",
+      "kind": "REVIEWED",
+      "payload": {
+        "adjudication": false,
+        "authority_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27209009%20AND%20SRC:MED&format=json&resultType=core",
+        "claim_hash": "220a448ee62d95cc71eba0ee98f000e138060678230b552f830b6bf3565a1574",
+        "decision_hash": "b834ee3318085d23b733d606eb9d761476f7bdadf3ebc61e78a26119433571e1",
+        "notices": [
+          {
+            "id": "27272951",
+            "reference": "Eur J Epidemiol. 2016 May;31(5):443-4. doi: 10.1007/s10654-016-0158-2.",
+            "source": "MED",
+            "type": "Comment in"
+          },
+          {
+            "id": "28790078",
+            "reference": "Am J Health Syst Pharm. 2017 Aug 15;74(16):1262-1266. doi: 10.2146/ajhp160443.",
+            "source": "MED",
+            "type": "Comment in"
+          }
+        ],
+        "outcome": "SUPPORTED",
+        "reason": "ABSTRACT_SCOPE_ONLY",
+        "review": 0,
+        "scope": "ABSTRACT",
+        "semantic": {
+          "quote": "Misinterpretation and abuse of statistical tests, confidence intervals, and statistical power have been decried for decades, yet remain rampant. A key problem is that there are no interpretations of these concepts that are at once simple, intuitive, correct, and foolproof. Instead, correct use and interpretation of these statistics requires an attention to detail which seems to tax the patience of working scientists. This high cognitive demand has led to an epidemic of shortcut definitions and interpretations that are simply wrong, sometimes disastrously so-and yet these misinterpretations dominate much of the scientific literature.",
+          "reason": "The abstract affirms that misinterpretation and abuse of statistical tests remain rampant and that such misinterpretations dominate much of the scientific literature. This matches the claim's assertion that misinterpretations of statistical tests remain widespread in scientific literature. The support is based solely on the supplied abstract, not on the full paper.",
+          "stance": "SUPPORT"
+        },
+        "source": {
+          "bytes": 2090,
+          "sha256": "d1ddcadcab891047e2f1f23c3d1d1279021617ee577de97235da5efef2e19d8b"
+        },
+        "version": "citationtrace/1"
+      },
+      "previous": "062ad0bcb633b77522609c89cda669276890385357d616988d415ef3ad2975fc",
+      "sequence": 2,
+      "version": "citationtrace/1"
+    },
+    {
+      "actor": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+      "case_id": "0",
+      "hash": "0b74bb83434a060db1d8eae78a0240f77cb31afb7ca9889c0a79aa7731bdddda",
+      "kind": "CHALLENGED",
+      "payload": {
+        "reason": "Recheck that the claim preserves abstract-only scope and does not imply every statistical result is false.",
+        "source": {
+          "bytes": 2090,
+          "sha256": "d1ddcadcab891047e2f1f23c3d1d1279021617ee577de97235da5efef2e19d8b"
+        }
+      },
+      "previous": "9ffab3b3ebaf0f574ccc8369a10fac78c07ec1b24ad6f4accc53971c9c7235db",
+      "sequence": 3,
+      "version": "citationtrace/1"
+    },
+    {
+      "actor": "0xcd72fa5b6a496d84b4a10bcff31d3b7c12346a9e",
+      "case_id": "0",
+      "hash": "5ea7cb5b79c960b6badee7c7abd82add9e61cdd6a000052066d38b29306ce1a1",
+      "kind": "ADJUDICATED",
+      "payload": {
+        "adjudication": true,
+        "authority_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27209009%20AND%20SRC:MED&format=json&resultType=core",
+        "claim_hash": "220a448ee62d95cc71eba0ee98f000e138060678230b552f830b6bf3565a1574",
+        "decision_hash": "6fa3b8cdabfea196c5f2ef1a1c9e345604f4fa2619e3509b84febcf1e725b0ff",
+        "notices": [
+          {
+            "id": "27272951",
+            "reference": "Eur J Epidemiol. 2016 May;31(5):443-4. doi: 10.1007/s10654-016-0158-2.",
+            "source": "MED",
+            "type": "Comment in"
+          },
+          {
+            "id": "28790078",
+            "reference": "Am J Health Syst Pharm. 2017 Aug 15;74(16):1262-1266. doi: 10.2146/ajhp160443.",
+            "source": "MED",
+            "type": "Comment in"
+          }
+        ],
+        "outcome": "SUPPORTED",
+        "reason": "ABSTRACT_SCOPE_ONLY",
+        "review": 1,
+        "scope": "ABSTRACT",
+        "semantic": {
+          "quote": "Misinterpretation and abuse of statistical tests, confidence intervals, and statistical power have been decried for decades, yet remain rampant. A key problem is that there are no interpretations of these concepts that are at once simple, intuitive, correct, and foolproof. Instead, correct use and interpretation of these statistics requires an attention to detail which seems to tax the patience of working scientists. This high cognitive demand has led to an epidemic of shortcut definitions and interpretations that are simply wrong, sometimes disastrously so-and yet these misinterpretations dominate much of the scientific literature.",
+          "reason": "The abstract explicitly links misinterpretation and abuse of statistical tests to ongoing widespread problems, stating that such misinterpretations dominate much of the scientific literature. This directly supports the claim that misinterpretations of statistical tests remain widespread in scientific literature, based solely on the supplied abstract.",
+          "stance": "SUPPORT"
+        },
+        "source": {
+          "bytes": 2090,
+          "sha256": "d1ddcadcab891047e2f1f23c3d1d1279021617ee577de97235da5efef2e19d8b"
+        },
+        "version": "citationtrace/1"
+      },
+      "previous": "0b74bb83434a060db1d8eae78a0240f77cb31afb7ca9889c0a79aa7731bdddda",
+      "sequence": 4,
+      "version": "citationtrace/1"
+    }
+  ]
+}

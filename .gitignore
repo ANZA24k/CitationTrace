@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.netlify/
+__pycache__/
+.pytest_cache/
+.env*
+*.zip
+.venv/
+artifacts/

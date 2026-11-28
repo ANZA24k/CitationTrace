@@ -1,0 +1,9 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "contract": "0xDDe7Fb5fa4fB31ee6d08FBCA3C2C6e0fA7Fc5648",
+  "studioAddress": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+  "deploymentTransaction": "0xaf4e4906709da1024303ddd0592e9698ea5402290a96211b98ec833617c04295",
+  "verifiedCase": 0,
+  "sourceSha256": "618083630c6f0a62c06ddeab9b2047c370b1389c943e6c8ed73687be1556fa06"
+}

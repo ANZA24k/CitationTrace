@@ -1,0 +1,10 @@
+{
+  "pmid": "27209009",
+  "doi": "10.1007/s10654-016-0149-3",
+  "claim": "Misinterpretations of statistical tests remain widespread in scientific literature.",
+  "manuscript": "Our methods discussion cites Greenland et al. (2016). Misinterpretations of statistical tests remain widespread in scientific literature.",
+  "commitment": {
+    "sha256": "d1ddcadcab891047e2f1f23c3d1d1279021617ee577de97235da5efef2e19d8b",
+    "bytes": 2090
+  }
+}

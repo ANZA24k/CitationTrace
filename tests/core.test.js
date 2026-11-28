@@ -1,0 +1,16 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+import {canonical,digest,bytes,normalizeSource,authorityUrl,transactionState,connectProvider,verifyEvents} from '../web/core.js';
+const raw=JSON.parse(fs.readFileSync(new URL('../evidence/authority-statistics.json',import.meta.url)));
+const record=JSON.parse(fs.readFileSync(new URL('../evidence/normalized-statistics.json',import.meta.url)));
+const ex=JSON.parse(fs.readFileSync(new URL('../web/public/example.json',import.meta.url)));
+test('browser and Python authority commitments agree',()=>{const r=normalizeSource(raw,ex.pmid,ex.doi);assert.deepEqual(r,record);assert.equal(digest(r),ex.commitment.sha256);assert.equal(bytes(r),ex.commitment.bytes);});
+test('canonical Unicode, DEL and supplementary characters are stable',()=>assert.equal(canonical({z:'é😀\u007f',a:1}),'{"a":1,"z":"\\u00e9\\ud83d\\ude00\\u007f"}'));
+test('reference identifier mismatch rejected',()=>assert.throws(()=>normalizeSource(raw,ex.pmid,'10.1234/fake')));
+test('source URLs cannot target another host',()=>{assert.throws(()=>authorityUrl('../private'));assert.match(authorityUrl(ex.pmid),/^https:\/\/www\.ebi\.ac\.uk\//);});
+test('wallet request and address verified',async()=>{let requested;const a=await connectProvider({request:async p=>{requested=p;return ['0x'+'a'.repeat(40)];}});assert.equal(a,'0x'+'a'.repeat(40));assert.equal(requested.method,'eth_requestAccounts');await assert.rejects(()=>connectProvider({request:async()=>[]}));});
+test('wallet rejection is surfaced',async()=>await assert.rejects(()=>connectProvider({request:async()=>{throw Error('User rejected');}}),/User rejected/));
+test('missing wallet reports Studio alternative',async()=>await assert.rejects(()=>connectProvider(null),/Studio/));
+test('finalized reverted execution is failure',()=>assert.deepEqual(transactionState({status:'FINALIZED',consensus_data:{leader_receipt:{execution_result:'ERROR'}}}),{state:'FINALIZED',failed:true,done:true}));
+test('accepted is not final',()=>assert.deepEqual(transactionState({statusName:'ACCEPTED',txExecutionResultName:'SUCCESS'}),{state:'ACCEPTED',failed:false,done:false}));
+test('undetermined consensus is terminal failure',()=>assert.deepEqual(transactionState({status:'UNDETERMINED'}),{state:'UNDETERMINED',failed:true,done:true}));
+test('receipt chain tampering detected',()=>{const e={version:'citationtrace/1',case_id:'0',sequence:0,actor:'owner',kind:'CREATED',previous:'',payload:{claim:'X'}};const item={...e,hash:digest(e)};const c={id:'0',events:1,head:item.hash};assert.ok(verifyEvents(c,[item]));assert.equal(verifyEvents(c,[{...item,payload:{claim:'Y'}}]),false);assert.equal(verifyEvents(c,[]),false);});
